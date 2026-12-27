@@ -1,4 +1,3 @@
-```markdown
 # Automated Vehicle Damage Detection and Segmentation
 
 Comparative analysis of deep-learning architectures for automated **vehicle damage detection and segmentation**.
@@ -28,7 +27,7 @@ The dataset is strongly imbalanced, with `scratch` being the most frequent class
 
 ### YOLO11n-Seg
 
-Pretrained model with 640x640 input, batch size 16, 50 epochs, and NVIDIA Tesla T4.
+Pretrained model with 640×640 input, batch size 16, 50 epochs, and NVIDIA Tesla T4.
 
 **Preliminary results:**
 
@@ -74,21 +73,19 @@ No final Mask R-CNN accuracy results are currently reported.
 
 ## Workflow
 
-```text
-VehiDE Dataset
-      ↓
-COCO Annotation Inspection
-      ↓
-Polygon → YOLO Segmentation Conversion
-      ↓
-Visual Verification
-      ↓
-Train / Validation / Test Split
-      ↓
-YOLO Training and Evaluation
-      ↓
-Accuracy + Segmentation + Efficiency
-```
+**VehiDE Dataset**  
+↓  
+**COCO Annotation Inspection**  
+↓  
+**Polygon → YOLO Segmentation Conversion**  
+↓  
+**Visual Verification**  
+↓  
+**Train / Validation / Test Split**  
+↓  
+**YOLO Training and Evaluation**  
+↓  
+**Accuracy + Segmentation + Efficiency**
 
 ## Technology
 
@@ -114,4 +111,3 @@ Python · PyTorch · Ultralytics YOLO · Torchvision · OpenCV · NumPy · Panda
 ## Goal
 
 Identify the best **accuracy–efficiency trade-off** for automated vehicle-damage detection and segmentation.
-```
